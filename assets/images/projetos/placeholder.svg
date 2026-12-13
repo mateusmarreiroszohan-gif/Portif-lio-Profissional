@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" fill="none">
-  <rect width="400" height="250" fill="#161620"/>
-  <rect x="1" y="1" width="398" height="248" stroke="#23232f" stroke-width="1" rx="8"/>
-  <text x="200" y="115" font-family="monospace" font-size="14" fill="#8b8b9a" text-anchor="middle">Projeto</text>
-  <text x="200" y="135" font-family="monospace" font-size="12" fill="#5a5a68" text-anchor="middle">adicionar imagem em assets/images/projetos/</text>
-  <circle cx="200" cy="80" r="30" fill="none" stroke="#00d4ff" stroke-width="2"/>
-  <path d="M175 80 L200 105 L225 80" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
